@@ -1,0 +1,17 @@
+**/venv/
+**/.venv/
+**/__pycache__/
+*.py[cod]
+**/dataset/
+**/datasets/
+*.pt
+*.pth
+*.onnx
+*.weights
+*.pb
+**/runs/
+**/outputs/
+**/checkpoints/
+.idea/
+.vscode/
+*.log
